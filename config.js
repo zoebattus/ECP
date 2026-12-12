@@ -1,21 +1,12 @@
 const firebaseConfig = {
-
   apiKey: "AIzaSyDzjzPz4F5T3XXrG60DyHlOVLPtZIa76SA",
-
   authDomain: "ecp-phase-1.firebaseapp.com",
-
   databaseURL: "https://ecp-phase-1-default-rtdb.europe-west1.firebasedatabase.app",
-
   projectId: "ecp-phase-1",
-
   storageBucket: "ecp-phase-1.firebasestorage.app",
-
   messagingSenderId: "334979374909",
-
   appId: "1:334979374909:web:cdb6a0b2b92f71cf41ef54",
-
   measurementId: "G-40KH3XKP01"
-
 };
 
 
