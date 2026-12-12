@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Protocole Expérimental</title>
+  <link rel="stylesheet" href="./style.css" />
+  <!-- SDK Firebase v10 Compat -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1 id="study-title">Chargement...</h1>
+      <div class="progress-bar"><div id="progress-fill"></div></div>
+    </header>
+
+    <main id="card" class="card">
+      <!-- PAGE 1 : CONSIGNES -->
+      <section id="step-1" class="step active">
+        <h2>Consignes</h2>
+        <div id="instructions-content" class="content-block"></div>
+        <div class="actions">
+          <button class="btn primary" onclick="goToStep(2)">Commencer</button>
+        </div>
+      </section>
+
+      <!-- PAGE 2 : COORDONNÉES -->
+      <section id="step-2" class="step">
+        <h2>Vos informations</h2>
+        <form id="participant-form">
+          <div id="dynamic-fields"></div>
+          <div class="actions">
+            <button type="button" class="btn secondary" onclick="goToStep(1)">Retour</button>
+            <button type="submit" class="btn primary">Continuer</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- PAGE 3 : SITUATION -->
+      <section id="step-3" class="step">
+        <h2 id="situation-title">Situation</h2>
+        <div id="situation-content" class="content-block highlight-box"></div>
+        <div class="actions">
+          <button class="btn secondary" onclick="goToStep(2)">Retour</button>
+          <button class="btn primary" onclick="goToStep(4)">Passer aux questions</button>
+        </div>
+      </section>
+
+      <!-- PAGE 4 : QUESTIONS AUDIO -->
+      <section id="step-4" class="step">
+        <h2 id="question-title">Question</h2>
+        <p id="question-prompt" class="question-text"></p>
+
+        <div class="recorder-box">
+          <div id="rec-status" class="rec-status">Prêt à enregistrer</div>
+          <div id="rec-timer" class="rec-timer">00:00</div>
+          <div class="rec-controls">
+            <button type="button" id="btn-record" class="btn record">Enregistrer</button>
+            <button type="button" id="btn-stop" class="btn stop" disabled>Arrêter</button>
+          </div>
+          <audio id="audio-preview" controls style="display: none;"></audio>
+        </div>
+
+        <div class="actions">
+          <button type="button" id="btn-next-question" class="btn primary" disabled>Question suivante</button>
+        </div>
+      </section>
+
+      <!-- PAGE 5 : REMERCIEMENTS -->
+      <section id="step-5" class="step">
+        <h2>Merci !</h2>
+        <div id="save-indicator" class="status-banner">Sauvegarde en cours...</div>
+        <div id="thankyou-content" class="content-block"></div>
+      </section>
+
+      <!-- VUE SUIVI DES PARTICIPANTS (accessible via ?admin=1) -->
+      <section id="step-admin" class="step">
+        <h2>Suivi des participants</h2>
+        <p class="subtitle">Liste en temps réel des participations enregistrées dans Firebase.</p>
+        <div id="participants-list" class="participants-list">Chargement...</div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
