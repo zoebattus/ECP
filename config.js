@@ -26,19 +26,13 @@ const STUDY_CONTENT = {
     </ul>
   ,
 
-
   // Page 2 : Consignes
   instructions: 
-    <p> Vous allez découvrir une situation que vous pourriez rencontrer dans votre environnement professionnel. IL vous sera ensuite présenté une question à laquelle vous devrez répondre oralement. 
-    l'aide de votre microphone.
-    Je vous demande de réfléchir à voix haute. 
-    Dites-moi ce que vous comprenez de la situation, ce que vous en pensez, les questions que vous vous posez et comment vous envisageriez de réagir. 
-    Il n'y a pas de bonne ou de mauvaise réponse. Le but est uniquement de porduire une réponse sincère et spontanée.</p>
-    <ul>
-      <li>Assurez-vous d'être dans un endroit calme.</li>
-      <li>Autorisez l'accès au microphone lorsque votre navigateur vous le demandera.</li>
+    <p>Vous allez découvrir une situation que vous pourriez rencontrer dans votre environnement professionnel. Il vous sera ensuite présenté une question à laquelle vous devrez répondre oralement.
+    Vous devrez expliquez comment vous comprenez la situation et ce que vous en pensez. 
+    Il n'y a pas de bonne ou de mauvaise réponse. Le but est uniquement de produire une réponse sincère et spontanée.</p>
     </ul>
-  `,
+    ,
 
   // Page 3 : Champs du formulaire (tu peux en ajouter ou retirer ici)
   participantFields: [
