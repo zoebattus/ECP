@@ -21,19 +21,20 @@
 
       <!-- PAGE 1 : PRÉSENTATION -->
       <section id="step-1" class="step active">
-        <h2>Consignes</h2>
-        <div id="instructions-content" class="content-block"></div>
+        <h2 id="presentation-title">Présentation</h2>
+        <div id="presentation-content" class="content-block"></div>
         <div class="actions">
-          <button class="btn primary" onclick="goToStep(2)">Commencer</button>
+          <button type="button" class="btn primary" onclick="goToStep(2)">Suivant</button>
         </div>
       </section>
-      
+
       <!-- PAGE 2 : CONSIGNES -->
-      <section id="step-2" class="step active">
-        <h2>Consignes</h2>
+      <section id="step-2" class="step">
+        <h2 id="instructions-title">Consignes</h2>
         <div id="instructions-content" class="content-block"></div>
         <div class="actions">
-          <button class="btn primary" onclick="goToStep(3)">Commencer</button>
+          <button type="button" class="btn secondary" onclick="goToStep(1)">Retour</button>
+          <button type="button" class="btn primary" onclick="goToStep(3)">Commencer</button>
         </div>
       </section>
 
@@ -54,8 +55,8 @@
         <h2 id="situation-title">Situation</h2>
         <div id="situation-content" class="content-block highlight-box"></div>
         <div class="actions">
-          <button class="btn secondary" onclick="goToStep(3)">Retour</button>
-          <button class="btn primary" onclick="goToStep(5)">Passer aux questions</button>
+          <button type="button" class="btn secondary" onclick="goToStep(3)">Retour</button>
+          <button type="button" class="btn primary" onclick="goToStep(5)">Passer aux questions</button>
         </div>
       </section>
 
