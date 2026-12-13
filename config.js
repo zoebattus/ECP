@@ -24,6 +24,8 @@ const STUDY_CONTENT = {
       <li>Assurez-vous d'être dans un endroit calme.</li>
       <li>Autorisez l'accès au microphone lorsque votre navigateur vous le demandera.</li>
     </ul>
+  ,
+
 
   // Page 2 : Consignes
   instructions: 
