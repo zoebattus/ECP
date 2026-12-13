@@ -1,5 +1,7 @@
-firebase.initializeApp(FIREBASE_CONFIG);
+irebase.initializeApp(FIREBASE_CONFIG);
 const db = firebase.database();
+
+const TOTAL_STEPS = 6;
 
 // État de la session
 const sessionData = {
@@ -18,8 +20,10 @@ let currentAudioBase64 = null;
 // Initialisation de l'interface
 document.addEventListener("DOMContentLoaded", async () => {
   document.getElementById("study-title").textContent = STUDY_CONTENT.title;
-  document.getElementById("instructions-content").innerHTML = STUDY_CONTENT.instructions;
-  document.getElementById("instructions-content").innerHTML = STUDY_CONTENT.instructions;
+  document.getElementById("presentation-title").textContent = STUDY_CONTENT.presentationTitle || "Présentation";
+  document.getElementById("presentation-content").innerHTML = STUDY_CONTENT.presentationText || "";
+  document.getElementById("instructions-title").textContent = STUDY_CONTENT.instructionsTitle || "Consignes";
+  document.getElementById("instructions-content").innerHTML = STUDY_CONTENT.instructions || "";
   document.getElementById("situation-title").textContent = STUDY_CONTENT.situationTitle;
   document.getElementById("situation-content").innerHTML = STUDY_CONTENT.situationText;
   document.getElementById("thankyou-content").innerHTML = STUDY_CONTENT.thankYouText;
@@ -50,23 +54,23 @@ function buildFormFields() {
 function goToStep(stepNumber) {
   document.querySelectorAll(".step").forEach(el => el.classList.remove("active"));
   document.getElementById(`step-${stepNumber}`).classList.add("active");
-  document.getElementById("progress-fill").style.width = `${stepNumber * 20}%`;
+  document.getElementById("progress-fill").style.width = `${Math.round((stepNumber / TOTAL_STEPS) * 100)}%`;
 
-  if (stepNumber === 4) {
+  if (stepNumber === 5) {
     renderQuestion(0);
   }
 }
 
-// Soumission des coordonnées (Étape 2)
+// Soumission des coordonnées (Étape 3)
 document.getElementById("participant-form").addEventListener("submit", (e) => {
   e.preventDefault();
   STUDY_CONTENT.participantFields.forEach(field => {
     sessionData.info[field.id] = document.getElementById(`field-${field.id}`).value.trim();
   });
-  goToStep(3);
+  goToStep(4);
 });
 
-// Affichage d'une question (Étape 4)
+// Affichage d'une question (Étape 5)
 function renderQuestion(index) {
   currentQuestionIdx = index;
   currentAudioBase64 = null;
@@ -153,7 +157,7 @@ document.getElementById("btn-next-question").addEventListener("click", async () 
   if (currentQuestionIdx < STUDY_CONTENT.questions.length - 1) {
     renderQuestion(currentQuestionIdx + 1);
   } else {
-    goToStep(5);
+    goToStep(6);
     await saveToFirebase();
   }
 });
