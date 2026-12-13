@@ -19,6 +19,7 @@ let currentAudioBase64 = null;
 document.addEventListener("DOMContentLoaded", async () => {
   document.getElementById("study-title").textContent = STUDY_CONTENT.title;
   document.getElementById("instructions-content").innerHTML = STUDY_CONTENT.instructions;
+  document.getElementById("instructions-content").innerHTML = STUDY_CONTENT.instructions;
   document.getElementById("situation-title").textContent = STUDY_CONTENT.situationTitle;
   document.getElementById("situation-content").innerHTML = STUDY_CONTENT.situationText;
   document.getElementById("thankyou-content").innerHTML = STUDY_CONTENT.thankYouText;
