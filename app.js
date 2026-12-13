@@ -1,4 +1,4 @@
-irebase.initializeApp(FIREBASE_CONFIG);
+firebase.initializeApp(FIREBASE_CONFIG);
 const db = firebase.database();
 
 const TOTAL_STEPS = 6;
