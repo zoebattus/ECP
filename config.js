@@ -1,4 +1,3 @@
-// 1. CONFIGURATION FIREBASE
 const FIREBASE_CONFIG = {
   apiKey: "AIzaSyDzjzPz4F5T3XXrG60DyHlOVLPtZIa76SA",
   authDomain: "ecp-phase-1.firebaseapp.com",
