@@ -29,7 +29,6 @@ const STUDY_CONTENT = {
 
   // Page 2 : Consignes
   instructions: 
-    
     <p> Vous allez découvrir une situation que vous pourriez rencontrer dans votre environnement professionnel. IL vous sera ensuite présenté une question à laquelle vous devrez répondre oralement. 
     l'aide de votre microphone.
     Je vous demande de réfléchir à voix haute. 
