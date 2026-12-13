@@ -14,10 +14,23 @@ const FIREBASE_CONFIG = {
 const STUDY_CONTENT = {
   title: "Analyse des pratiuqes porfessionnelles",
  
-  // Page 1 : Consignes
+  // Page 1 : Présentation
   instructions: `
-    <p>Bienvenue dans cette étude. Votre participation durera environ <strong>5 minutes</strong>.</p>
-    <p>Vous allez lire une courte mise en situation, puis répondre oralement à quelques questions à l'aide de votre microphone.Vous allez découvrir une situation que vous pourriez rencontrer dans votre environnement professionnel. Je vous demande de réfléchir à voix haute. 
+    <p>Bienvenue dans cette étude sur l'analyse de pratique professionnelle.
+    Votre participation durera environ <strong>10 minutes</strong>. 
+    Vous devrez enregistrer votre réponse à l'aide du microphone de votre ordinateur. 
+    Assurez vous d'avoir le matériel nécessaire pour participer à cette étude.</p>
+    <ul>
+      <li>Assurez-vous d'être dans un endroit calme.</li>
+      <li>Autorisez l'accès au microphone lorsque votre navigateur vous le demandera.</li>
+    </ul>
+
+  // Page 2 : Consignes
+  instructions: 
+    
+    <p> Vous allez découvrir une situation que vous pourriez rencontrer dans votre environnement professionnel. IL vous sera ensuite présenté une question à laquelle vous devrez répondre oralement. 
+    l'aide de votre microphone.
+    Je vous demande de réfléchir à voix haute. 
     Dites-moi ce que vous comprenez de la situation, ce que vous en pensez, les questions que vous vous posez et comment vous envisageriez de réagir. 
     Il n'y a pas de bonne ou de mauvaise réponse. Le but est uniquement de porduire une réponse sincère et spontanée.</p>
     <ul>
@@ -26,21 +39,21 @@ const STUDY_CONTENT = {
     </ul>
   `,
 
-  // Page 2 : Champs du formulaire (tu peux en ajouter ou retirer ici)
+  // Page 3 : Champs du formulaire (tu peux en ajouter ou retirer ici)
   participantFields: [
     { id: "nom", label: "Nom", type: "text", required: true, placeholder: "Ex. Dupont" },
     { id: "prenom", label: "Prénom", type: "text", required: true, placeholder: "Ex. Camille" },
     { id: "email", label: "Email ou Numéro étudiant (optionnel)", type: "text", required: false, placeholder: "Ex. camille@univ.fr" }
   ],
 
-  // Page 3 : Mise en situation
+  // Page 4 : Mise en situation
   situationTitle: "Mise en situation",
   situationText: `
     <p><em>[Texte de la situation à modifier ici]</em></p>
     <p>Imaginez que vous êtes confronté(e) à la scène suivante : vous devez prendre une décision rapide alors que plusieurs informations contradictoires vous parviennent simultanément...</p>
   `,
 
-  // Page 4 : Questions avec réponse vocale (tu peux en ajouter autant que souhaité)
+  // Page 5 : Questions avec réponse vocale (tu peux en ajouter autant que souhaité)
   questions: [
     {
       id: "q1",
@@ -54,7 +67,7 @@ const STUDY_CONTENT = {
     }
   ],
 
-  // Page 5 : Remerciements
+  // Page 6 : Remerciements
   thankYouText: `
     <p>Vos réponses audio et vos informations ont bien été enregistrées.</p>
     <p>Merci beaucoup pour votre contribution à cette recherche !</p>
