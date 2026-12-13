@@ -18,7 +18,8 @@
     </header>
 
     <main id="card" class="card">
-      <!-- PAGE 1 : CONSIGNES -->
+
+      <!-- PAGE 1 : PRESENTATION -->
       <section id="step-1" class="step active">
         <h2>Consignes</h2>
         <div id="instructions-content" class="content-block"></div>
@@ -26,31 +27,40 @@
           <button class="btn primary" onclick="goToStep(2)">Commencer</button>
         </div>
       </section>
+      
+      <!-- PAGE 2 : CONSIGNES -->
+      <section id="step-2" class="step active">
+        <h2>Consignes</h2>
+        <div id="instructions-content" class="content-block"></div>
+        <div class="actions">
+          <button class="btn primary" onclick="goToStep(3)">Commencer</button>
+        </div>
+      </section>
 
-      <!-- PAGE 2 : COORDONNÉES -->
-      <section id="step-2" class="step">
+      <!-- PAGE 3 : COORDONNÉES -->
+      <section id="step-3" class="step">
         <h2>Vos informations</h2>
         <form id="participant-form">
           <div id="dynamic-fields"></div>
           <div class="actions">
-            <button type="button" class="btn secondary" onclick="goToStep(1)">Retour</button>
+            <button type="button" class="btn secondary" onclick="goToStep(2)">Retour</button>
             <button type="submit" class="btn primary">Continuer</button>
           </div>
         </form>
       </section>
 
-      <!-- PAGE 3 : SITUATION -->
-      <section id="step-3" class="step">
+      <!-- PAGE 4 : SITUATION -->
+      <section id="step-4" class="step">
         <h2 id="situation-title">Situation</h2>
         <div id="situation-content" class="content-block highlight-box"></div>
         <div class="actions">
-          <button class="btn secondary" onclick="goToStep(2)">Retour</button>
-          <button class="btn primary" onclick="goToStep(4)">Passer aux questions</button>
+          <button class="btn secondary" onclick="goToStep(3)">Retour</button>
+          <button class="btn primary" onclick="goToStep(5)">Passer aux questions</button>
         </div>
       </section>
 
-      <!-- PAGE 4 : QUESTIONS AUDIO -->
-      <section id="step-4" class="step">
+      <!-- PAGE 5 : QUESTIONS AUDIO -->
+      <section id="step-5" class="step">
         <h2 id="question-title">Question</h2>
         <p id="question-prompt" class="question-text"></p>
 
@@ -69,8 +79,8 @@
         </div>
       </section>
 
-      <!-- PAGE 5 : REMERCIEMENTS -->
-      <section id="step-5" class="step">
+      <!-- PAGE 6 : REMERCIEMENTS -->
+      <section id="step-6" class="step">
         <h2>Merci !</h2>
         <div id="save-indicator" class="status-banner">Sauvegarde en cours...</div>
         <div id="thankyou-content" class="content-block"></div>
