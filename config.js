@@ -12,12 +12,14 @@ const FIREBASE_CONFIG = {
 
 // 2. CONTENU MODIFIABLE DE L'EXPÉRIENCE
 const STUDY_CONTENT = {
-  title: "Étude sur la perception et la prise de décision",
+  title: "Analyse des pratiuqes porfessionnelles",
  
   // Page 1 : Consignes
   instructions: `
     <p>Bienvenue dans cette étude. Votre participation durera environ <strong>5 minutes</strong>.</p>
-    <p>Vous allez lire une courte mise en situation, puis répondre oralement à quelques questions à l'aide de votre microphone.</p>
+    <p>Vous allez lire une courte mise en situation, puis répondre oralement à quelques questions à l'aide de votre microphone.Vous allez découvrir une situation que vous pourriez rencontrer dans votre environnement professionnel. Je vous demande de réfléchir à voix haute. 
+    Dites-moi ce que vous comprenez de la situation, ce que vous en pensez, les questions que vous vous posez et comment vous envisageriez de réagir. 
+    Il n'y a pas de bonne ou de mauvaise réponse. Le but est uniquement de porduire une réponse sincère et spontanée.</p>
     <ul>
       <li>Assurez-vous d'être dans un endroit calme.</li>
       <li>Autorisez l'accès au microphone lorsque votre navigateur vous le demandera.</li>
