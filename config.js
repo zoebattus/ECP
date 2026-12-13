@@ -12,7 +12,7 @@ const FIREBASE_CONFIG = {
 
 // 2. CONTENU MODIFIABLE DE L'EXPÉRIENCE
 const STUDY_CONTENT = {
-  title: "Analyse des pratiuqes porfessionnelles",
+  title: "Analyse des pratiques professionnelles",
  
   // Page 1 : Présentation
   instructions: `
