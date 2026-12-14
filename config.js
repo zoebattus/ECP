@@ -18,8 +18,10 @@ const STUDY_CONTENT = {
   presentationTitle: "Présentation de l'étude",
   presentationText: `
     <p>Bienvenue dans cette étude sur l'analyse de pratique professionnelle.</p>
-    <p>Votre participation durera environ <strong>10 minutes</strong>. Au cours de cette session, vous découvrirez plusieurs situations professionnelles et vous enregistrerez vos commentaires à l'aide du microphone de votre ordinateur.</p>
+    <p>Cette étude se déroulera en deux sessions similaires. Vous vous apprêtez à effectuer la première session.</p>
+    <p>Au cours de ces sessions, vous découvrirez plusieurs situations professionnelles et vous enregistrerez vos commentaires à l'aide du microphone de votre ordinateur.</p>
     <p>Pour garantir l'anonymat de vos données, aucune information nominative (ni nom, ni prénom, ni adresse email) ne vous est demandée. Vous allez simplement créer un <strong>code personnel unique</strong> qui permettra d'identifier votre participation de manière anonyme.</p>
+    <p>Votre participation durera environ <strong>10 minutes</strong>.<p>
     <ul>
       <li>Assurez-vous d'être dans un endroit calme et de disposer d'un microphone fonctionnel.</li>
       <li>Autorisez l'accès au microphone lorsque votre navigateur vous le demandera.</li>
@@ -38,11 +40,11 @@ const STUDY_CONTENT = {
   // Page 3 : Code personnel unique d'anonymisation
   codeTitle: "Identification anonyme",
   codeInstructions: `
-    <p>Veuillez créer un <strong>code personnel unique</strong> (par exemple : les initiales de votre ville de naissance suivies du jour de votre mois de naissance et de 2 lettres, comme <code>TOU14AB</code>).</p>
-    <p>Notez-le si vous souhaitez pouvoir le retrouver ultérieurement : il remplace toute donnée nominative.</p>
+    <p>Veuillez créer un <strong>code personnel unique</strong> (par exemple : les trois premières lettres de votre ville de naissance suivies de votre mois de naissance, comme <code>TOU12</code>).</p>
+    <p>Conservez le précieusement car il vous le sera demandé lors de la seconde session.</p>
   `,
   codeLabel: "Votre code personnel unique",
-  codePlaceholder: "Ex. TOU14AB",
+  codePlaceholder: "Ex. TOU12",
   codeMinLength: 4,
 
   // 4 mises en situation tirées au sort (1 question audio par situation)
