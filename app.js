@@ -66,7 +66,7 @@ function renderSituation(sitIdx) {
   currentSituationIdx = sitIdx;
   const sit = orderedSituations[sitIdx];
   document.getElementById("situation-title").textContent =
-    `${sit.title} (${sitIdx + 1} / ${orderedSituations.length})`;
+  `Mise en situation (${sitIdx + 1} / ${orderedSituations.length})`;
   document.getElementById("situation-content").innerHTML = sit.text;
 }
 
