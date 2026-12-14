@@ -19,7 +19,7 @@
 
     <main id="card" class="card">
 
-      <!-- PAGE 1 : PRÉSENTATION -->
+      <!-- PAGE 1 : PRÉSENTATION LONGUE -->
       <section id="step-1" class="step active">
         <h2 id="presentation-title">Présentation</h2>
         <div id="presentation-content" class="content-block"></div>
@@ -34,33 +34,43 @@
         <div id="instructions-content" class="content-block"></div>
         <div class="actions">
           <button type="button" class="btn secondary" onclick="goToStep(1)">Retour</button>
-          <button type="button" class="btn primary" onclick="goToStep(3)">Commencer</button>
+          <button type="button" class="btn primary" onclick="goToStep(3)">Continuer</button>
         </div>
       </section>
 
-      <!-- PAGE 3 : COORDONNÉES -->
+      <!-- PAGE 3 : IDENTIFICATION PAR CODE PERSONNEL UNIQUE -->
       <section id="step-3" class="step">
-        <h2>Vos informations</h2>
+        <h2 id="code-title">Identification</h2>
+        <div id="code-instructions" class="content-block"></div>
         <form id="participant-form">
-          <div id="dynamic-fields"></div>
+          <div class="form-group">
+            <label id="code-label" for="participant-code">Code personnel unique *</label>
+            <input
+              type="text"
+              id="participant-code"
+              name="participant_code"
+              required
+              autocomplete="off"
+              placeholder="Ex. TOU14AB"
+            />
+          </div>
           <div class="actions">
             <button type="button" class="btn secondary" onclick="goToStep(2)">Retour</button>
-            <button type="submit" class="btn primary">Continuer</button>
+            <button type="submit" class="btn primary">Commencer les situations</button>
           </div>
         </form>
       </section>
 
-      <!-- PAGE 4 : SITUATION -->
+      <!-- PAGE 4 : MISE EN SITUATION -->
       <section id="step-4" class="step">
         <h2 id="situation-title">Situation</h2>
         <div id="situation-content" class="content-block highlight-box"></div>
         <div class="actions">
-          <button type="button" class="btn secondary" onclick="goToStep(3)">Retour</button>
-          <button type="button" class="btn primary" onclick="goToStep(5)">Passer aux questions</button>
+          <button type="button" class="btn primary" onclick="goToStep(5)">Passer à la question</button>
         </div>
       </section>
 
-      <!-- PAGE 5 : QUESTIONS AUDIO -->
+      <!-- PAGE 5 : QUESTION AUDIO UNIQUE DE LA SITUATION -->
       <section id="step-5" class="step">
         <h2 id="question-title">Question</h2>
         <p id="question-prompt" class="question-text"></p>
@@ -76,7 +86,7 @@
         </div>
 
         <div class="actions">
-          <button type="button" id="btn-next-question" class="btn primary" disabled>Question suivante</button>
+          <button type="button" id="btn-next-question" class="btn primary" disabled>Situation suivante</button>
         </div>
       </section>
 
@@ -101,4 +111,3 @@
   <script src="./app.js"></script>
 </body>
 </html>
-
