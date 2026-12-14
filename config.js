@@ -36,8 +36,11 @@ const STUDY_CONTENT = {
   instructions: `
     <p>Vous allez découvrir 2 situations que vous pourriez rencontrer dans votre environnement professionnel.</p>
     <p>Après chaque situation, quelques questions vous serons présentées pour vous aider à décrire ce que vous pensez.</p>
-    <p>Il s'agit de réfléchir à voix haute: décrivez ce que vous comprenez de la situation, ce que vous en pensez et comment vous envisageriez de réagir.</p>
+    <p>Attention! Lisez attentivement chaque situation. Une fois que vous passerez à l'étape d'analyse, vous ne pourrez plus revenir en arrière.</p>
+    <p>Lors de l'analyse, il s'agit simplement de réfléchir à voix haute. </p>
+    <p>Décrivez ce que vous comprenez de la situation, ce que vous en pensez et comment vous envisageriez de réagir.</p>
     <p>Il n'y a pas de bonne ou de mauvaise réponse. Le but est uniquement de produire une réponse sincère et spontanée.</p>
+
   `,
 
   // Page 3 : Code personnel unique d'anonymisation
