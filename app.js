@@ -102,7 +102,7 @@ function renderQuestionForCurrentSituation() {
   const sit = orderedSituations[currentSituationIdx];
 
   document.getElementById("question-title").textContent =
-    sit.questionTitle || `Question — ${sit.title}`;
+    sit.questionTitle || `Analyse — ${sit.title}`;
   document.getElementById("question-prompt").textContent = sit.questionPrompt;
   document.getElementById("rec-status").textContent = "Prêt à enregistrer";
   document.getElementById("rec-status").classList.remove("recording");
