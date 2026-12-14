@@ -52,7 +52,7 @@ const STUDY_CONTENT = {
   situations: [
     {
       id: "sit_1",
-      title: "Mise en situation 1",
+      title: "Mise en situation",
       text: `
         <p><em>Vous effectuez votre alternance depuis plusieurs mois dans une entreprise. Vous travaillez régulièrement avec un collègue qui occupe un poste similaire au vôtre.
 Depuis plusieurs semaines, vous constatez que votre collègue arrive systématiquement avec 10 à 20 minutes de retard aux réunions d'équipe du matin.  
@@ -61,12 +61,12 @@ Un jour, votre responsable fait une remarque devant toute l'équipe concernant l
 Celui-ci répond simplement qu'il fait « de son mieux » et qu'il ne peut pas toujours maîtriser les imprévus.
 Ces retards commencent à devenir un sujet de conversation au sein de votre équipe.</em></p>
       `,
-      questionTitle: "Réponse orale — Situation 1",
+      questionTitle: "Votre analyse",
       questionPrompt: "Que vous évoque cette situation? Quelles émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
     },
     {
       id: "sit_2",
-      title: "Mise en situation 2",
+      title: "Mise en situation",
       text: `
         <p><em>Vous êtes en alternance depuis plusieurs mois dans une entreprise. Votre travail est globalement apprécié et vous avez reçu quelques retours positifs de votre tuteur concernant votre progression.
 Lors d'un échange informel, votre responsable vous annonce qu'il souhaiterait vous confier la coordination d'un petit projet qui doit être mis en place dans les prochaines semaines. 
@@ -75,7 +75,7 @@ Votre responsable vous explique qu'il pense que vous avez les capacités nécess
 Vous êtes plutôt satisfait(e) de cette proposition, mais vous savez que plusieurs salariés plus expérimentés auraient également pu être sollicités. 
 Vous avez d'ailleurs entendu récemment deux collègues exprimer leur intérêt pour ce projet.</em></p>
       `,
-      questionTitle: "Réponse orale — Situation 2",
+      questionTitle: "Votre analyse",
       questionPrompt: "Que vous évoque cette situation? Quelle émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
     }
   ],
