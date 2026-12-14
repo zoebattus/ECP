@@ -66,7 +66,7 @@ function renderSituation(sitIdx) {
   currentSituationIdx = sitIdx;
   const sit = orderedSituations[sitIdx];
   document.getElementById("situation-title").textContent =
-  `Mise en situation (${sitIdx + 1} / ${orderedSituations.length})`;
+    `Mise en situation (${sitIdx + 1} / ${orderedSituations.length})`;
   document.getElementById("situation-content").innerHTML = sit.text;
 }
 
@@ -96,21 +96,41 @@ document.getElementById("participant-form").addEventListener("submit", (e) => {
   goToStep(4);
 });
 
+// Remise à zéro de l'enregistrement (lecteur, chrono, statut, boutons)
+function resetRecording() {
+  stopTimer();
+
+  const preview = document.getElementById("audio-preview");
+  preview.pause();
+  if (preview.src && preview.src.startsWith("blob:")) {
+    URL.revokeObjectURL(preview.src);
+  }
+  preview.removeAttribute("src");
+  preview.load();
+  preview.style.display = "none";
+
+  currentAudioBase64 = null;
+  audioChunks = [];
+  secondsElapsed = 0;
+
+  document.getElementById("rec-timer").textContent = "00:00";
+  document.getElementById("rec-status").textContent = "Prêt à enregistrer";
+  document.getElementById("rec-status").classList.remove("recording");
+  document.getElementById("btn-next-question").disabled = true;
+  document.getElementById("btn-delete").disabled = true;
+}
+
 // Affichage de la question audio de la situation courante (Étape 5)
 function renderQuestionForCurrentSituation() {
-  currentAudioBase64 = null;
   const sit = orderedSituations[currentSituationIdx];
 
   document.getElementById("question-title").textContent =
     sit.questionTitle || `Votre analyse — ${sit.title}`;
   document.getElementById("question-prompt").textContent = sit.questionPrompt;
-  document.getElementById("rec-status").textContent = "Prêt à enregistrer";
-  document.getElementById("rec-status").classList.remove("recording");
-  document.getElementById("rec-timer").textContent = "00:00";
 
-  const preview = document.getElementById("audio-preview");
-  preview.style.display = "none";
-  preview.src = "";
+  resetRecording();
+  document.getElementById("btn-record").disabled = false;
+  document.getElementById("btn-stop").disabled = true;
 
   const isLastSituation = currentSituationIdx === orderedSituations.length - 1;
   const btnNext = document.getElementById("btn-next-question");
@@ -120,22 +140,57 @@ function renderQuestionForCurrentSituation() {
 
 // Contrôles Audio (MediaRecorder)
 document.getElementById("btn-record").addEventListener("click", async () => {
+  let stream;
   try {
-    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  } catch (err) {
+    console.error("getUserMedia :", err);
+    alert("Impossible d'accéder au microphone. Vérifiez les autorisations de votre navigateur.");
+    return;
+  }
+
+  // Vérifie que le micro transmet bien un flux
+  const track = stream.getAudioTracks()[0];
+  if (!track || track.muted || track.readyState !== "live") {
+    stream.getTracks().forEach(t => t.stop());
+    alert("Le micro ne transmet aucun son. Vérifiez qu'il est autorisé et non coupé, puis réessayez.");
+    return;
+  }
+
+  // Efface tout enregistrement précédent avant de recommencer
+  resetRecording();
+
+  // Interface prête AVANT de démarrer
+  document.getElementById("btn-record").disabled = true;
+  document.getElementById("btn-stop").disabled = false;
+  document.getElementById("btn-delete").disabled = true;
+  document.getElementById("btn-next-question").disabled = true;
+
+  try {
     audioChunks = [];
     // Débit léger (32 kbps) idéal pour stockage direct dans Realtime Database
     mediaRecorder = new MediaRecorder(stream, { audioBitsPerSecond: 32000 });
 
     mediaRecorder.ondataavailable = (e) => {
-      if (e.data.size > 0) audioChunks.push(e.data);
+      if (e.data && e.data.size > 0) audioChunks.push(e.data);
     };
 
     mediaRecorder.onstop = () => {
+      stream.getTracks().forEach(t => t.stop());
       const blob = new Blob(audioChunks, { type: mediaRecorder.mimeType || "audio/webm" });
-      const url = URL.createObjectURL(blob);
+      console.log("Audio :", blob.size, "octets,", blob.type);
+
+      if (blob.size < 1000) {
+        alert("L'enregistrement semble vide. Vérifiez votre micro puis recommencez.");
+        resetRecording();
+        document.getElementById("btn-record").disabled = false;
+        return;
+      }
+
       const preview = document.getElementById("audio-preview");
-      preview.src = url;
+      preview.src = URL.createObjectURL(blob);
       preview.style.display = "block";
+      document.getElementById("btn-delete").disabled = false;
 
       // Conversion en Base64 pour Firebase Realtime Database
       const reader = new FileReader();
@@ -144,19 +199,20 @@ document.getElementById("btn-record").addEventListener("click", async () => {
         document.getElementById("btn-next-question").disabled = false;
       };
       reader.readAsDataURL(blob);
-
-      stream.getTracks().forEach(track => track.stop());
     };
+
+    mediaRecorder.onerror = (e) => console.error("MediaRecorder :", e);
 
     mediaRecorder.start();
     startTimer();
     document.getElementById("rec-status").textContent = "Enregistrement en cours...";
     document.getElementById("rec-status").classList.add("recording");
-    document.getElementById("btn-record").disabled = true;
-    document.getElementById("btn-stop").disabled = false;
-    document.getElementById("btn-next-question").disabled = true;
   } catch (err) {
-    alert("Impossible d'accéder au microphone. Vérifiez les autorisations de votre navigateur.");
+    console.error("Erreur après ouverture du micro :", err);
+    stream.getTracks().forEach(t => t.stop());
+    document.getElementById("btn-record").disabled = false;
+    document.getElementById("btn-stop").disabled = true;
+    alert("L'enregistrement n'a pas pu démarrer : " + err.message);
   }
 });
 
@@ -164,11 +220,19 @@ document.getElementById("btn-stop").addEventListener("click", () => {
   if (mediaRecorder && mediaRecorder.state !== "inactive") {
     mediaRecorder.stop();
     stopTimer();
-    document.getElementById("rec-status").textContent = "Enregistrement terminé (vous pouvez réécouter ou recommencer)";
+    document.getElementById("rec-status").textContent = "Enregistrement terminé (vous pouvez réécouter, effacer ou recommencer)";
     document.getElementById("rec-status").classList.remove("recording");
     document.getElementById("btn-record").disabled = false;
     document.getElementById("btn-stop").disabled = true;
   }
+});
+
+// Bouton Effacer
+document.getElementById("btn-delete").addEventListener("click", () => {
+  if (mediaRecorder && mediaRecorder.state === "recording") return;
+  resetRecording();
+  document.getElementById("btn-record").disabled = false;
+  document.getElementById("btn-stop").disabled = true;
 });
 
 document.getElementById("btn-next-question").addEventListener("click", async () => {
@@ -187,8 +251,17 @@ document.getElementById("btn-next-question").addEventListener("click", async () 
     currentSituationIdx++;
     goToStep(4);
   } else {
-    goToStep(6);
-    await saveToFirebase();
+    const btn = document.getElementById("btn-next-question");
+    btn.disabled = true;
+    btn.textContent = "Envoi en cours...";
+    const ok = await saveToFirebase();
+    if (ok) {
+      goToStep(6);
+    } else {
+      alert("L'envoi a échoué. Vérifiez votre connexion puis réessayez.");
+      btn.disabled = false;
+      btn.textContent = "Terminer et envoyer";
+    }
   }
 });
 
@@ -232,11 +305,13 @@ async function saveToFirebase() {
     indicator.textContent = "Enregistrement confirmé.";
     indicator.style.background = "#dcfce7";
     indicator.style.color = "#166534";
+    return true;
   } catch (error) {
     console.error(error);
     indicator.textContent = "Erreur lors de la sauvegarde : " + error.message;
     indicator.style.background = "#fee2e2";
     indicator.style.color = "#991b1b";
+    return false;
   }
 }
 
