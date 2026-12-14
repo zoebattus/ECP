@@ -53,10 +53,16 @@ const STUDY_CONTENT = {
       id: "sit_1",
       title: "Mise en situation 1",
       text: `
-        <p><em>[Texte de la situation 1 à modifier ici]</em></p>
+        <p><em>Vous effectuez votre alternance depuis plusieurs mois dans une entreprise. Vous travaillez régulièrement avec un collègue qui occupe un poste similaire au vôtre.
+Depuis plusieurs semaines, vous constatez que votre collègue arrive systématiquement avec 10 à 20 minutes de retard aux réunions d'équipe du matin.  
+Ces retards obligent parfois les autres membres de l'équipe à répéter certaines informations ou à attendre avant de commencer.
+Un jour, votre responsable fait une remarque devant toute l'équipe concernant le manque de ponctualité de ce collègue. 
+Celui-ci répond simplement qu'il fait « de son mieux » et qu'il ne peut pas toujours maîtriser les imprévus.
+Vous avez également remarqué que ce collègue quitte régulièrement son poste à l'heure, alors que d'autres membres de l'équipe restent parfois quelques minutes supplémentaires pour terminer leur travail.
+Ces retards commencent à devenir un sujet de conversation au sein de votre équipe.</em></p>
       `,
       questionTitle: "Réponse orale — Situation 1",
-      questionPrompt: "Quelle est votre analyse de cette situation et comment réagiriez-vous ?"
+      questionPrompt: "Que vous évoque cette situation? Quelle émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
     },
     {
       id: "sit_2",
@@ -65,7 +71,7 @@ const STUDY_CONTENT = {
         <p><em>[Texte de la situation 2 à modifier ici]</em></p>
       `,
       questionTitle: "Réponse orale — Situation 2",
-      questionPrompt: "Quels éléments retenez-vous dans cette situation et quelles questions vous posez-vous ?"
+      questionPrompt: "Que vous évoque cette situation? Quelle émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
     },
     {
       id: "sit_3",
@@ -74,7 +80,7 @@ const STUDY_CONTENT = {
         <p><em>[Texte de la situation 3 à modifier ici]</em></p>
       `,
       questionTitle: "Réponse orale — Situation 3",
-      questionPrompt: "Comment comprenez-vous cette situation et quelle réponse envisageriez-vous ?"
+      questionPrompt: "Que vous évoque cette situation? Quelle émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
     },
     {
       id: "sit_4",
@@ -83,7 +89,7 @@ const STUDY_CONTENT = {
         <p><em>[Texte de la situation 4 à modifier ici]</em></p>
       `,
       questionTitle: "Réponse orale — Situation 4",
-      questionPrompt: "Quelle est votre réaction spontanée face à cette situation ?"
+      questionPrompt: "Que vous évoque cette situation? Quelle émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
     }
   ],
 
