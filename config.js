@@ -18,7 +18,7 @@ const STUDY_CONTENT = {
   presentationTitle: "Présentation de l'étude",
   presentationText: `
     <p>Bienvenue dans cette étude sur l'analyse de pratique professionnelle.</p>
-    <p>Votre participation durera environ <strong>10 minutes</strong>. Au cours de cette session, vous découvrirez plusieurs situations professionnelles et vous enregistrerez vos réponses orales à l'aide du microphone de votre ordinateur.</p>
+    <p>Votre participation durera environ <strong>10 minutes</strong>. Au cours de cette session, vous découvrirez plusieurs situations professionnelles et vous enregistrerez vos commentaires à l'aide du microphone de votre ordinateur.</p>
     <p>Pour garantir l'anonymat de vos données, aucune information nominative (ni nom, ni prénom, ni adresse email) ne vous est demandée. Vous créerez simplement un <strong>code personnel unique</strong> qui permettra d'identifier votre participation de manière anonyme.</p>
     <ul>
       <li>Assurez-vous d'être dans un endroit calme et de disposer d'un microphone fonctionnel.</li>
