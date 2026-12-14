@@ -54,7 +54,7 @@ const STUDY_CONTENT = {
   situations: [
     {
       id: "sit_1",
-      title: "Mise en situation",
+      title: "Mise en situation - Lisez attentivement",
       text: `
         <p><em>Vous effectuez votre alternance depuis plusieurs mois dans une entreprise. Vous travaillez régulièrement avec un collègue qui occupe un poste similaire au vôtre.
 Depuis plusieurs semaines, vous constatez que votre collègue arrive systématiquement avec 10 à 20 minutes de retard aux réunions d'équipe du matin.  
@@ -68,14 +68,16 @@ Ces retards commencent à devenir un sujet de conversation au sein de votre équ
     },
     {
       id: "sit_2",
-      title: "Mise en situation",
+      title: "Mise en situation - Lisez attentivement",
       text: `
-        <p><em>Vous êtes en alternance depuis plusieurs mois dans une entreprise. Votre travail est globalement apprécié et vous avez reçu quelques retours positifs de votre tuteur concernant votre progression.
-Lors d'un échange informel, votre responsable vous annonce qu'il souhaiterait vous confier la coordination d'un petit projet qui doit être mis en place dans les prochaines semaines. 
-Ce projet implique de travailler avec plusieurs salariés de l'entreprise et de présenter régulièrement l'avancement des travaux à la direction.
-Votre responsable vous explique qu'il pense que vous avez les capacités nécessaires pour mener cette mission et que cela pourrait constituer une expérience intéressante pour votre parcours professionnel.
-Vous êtes plutôt satisfait(e) de cette proposition, mais vous savez que plusieurs salariés plus expérimentés auraient également pu être sollicités. 
-Vous avez d'ailleurs entendu récemment deux collègues exprimer leur intérêt pour ce projet.</em></p>
+        <p><em>Vous travaillez depuis plusieurs mois dans une entreprise en tant qu'alternant(e). 
+Votre travail est globalement apprécié et votre tuteur a récemment souligné les progrès réalisés par les alternants de votre service.
+Votre responsable annonce à l'équipe qu'il souhaite confier à un alternant la coordination d'un petit projet qui doit être mis en place dans les prochaines semaines. 
+Cette mission implique de travailler avec plusieurs salariés de l'entreprise et de présenter régulièrement l'avancement des travaux à la direction.
+Il propose cette responsabilité à un alternant de votre équipe. Il estime que celui-ci possède les capacités nécessaires pour mener cette mission et que cela pourrait constituer une expérience intéressante pour son parcours professionnel.
+Vous savez que cet alternant est arrivé dans l'entreprise à peu près au même moment que vous. 
+Vous avez constaté que son travail est apprécié, mais vous avez également remarqué que plusieurs autres alternants de l'équipe auraient pu prétendre à cette responsabilité. 
+Deux d'entre eux avaient d'ailleurs exprimé leur intérêt pour le projet.</em></p>
       `,
       questionTitle: "Votre analyse",
       questionPrompt: "Que vous évoque cette situation? Quelle émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
