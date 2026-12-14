@@ -21,7 +21,7 @@ const STUDY_CONTENT = {
     <p>Cette étude se déroulera en deux sessions similaires. Vous vous apprêtez à effectuer la première session.</p>
     <p>Au cours de ces sessions, vous découvrirez plusieurs situations professionnelles et vous enregistrerez vos commentaires à l'aide du microphone de votre ordinateur.</p>
     <p>Pour garantir l'anonymat de vos données, aucune information nominative (ni nom, ni prénom, ni adresse email) ne vous est demandée. Vous allez simplement créer un <strong>code personnel unique</strong> qui permettra d'identifier votre participation de manière anonyme.</p>
-    <p>Votre participation durera environ <strong>10 minutes</strong>.</p>
+    <p>Votre participation durera environ <strong>5 minutes</strong>.</p>
     <ul>
       <li>Assurez-vous d'être dans un endroit calme et de disposer d'un microphone fonctionnel.</li>
       <li>Autorisez l'accès au microphone lorsque votre navigateur vous le demandera.</li>
@@ -32,7 +32,7 @@ const STUDY_CONTENT = {
   // Page 2 : Consignes
   instructionsTitle: "Consignes",
   instructions: `
-    <p>Vous allez découvrir 4 situations que vous pourriez rencontrer dans votre environnement professionnel. Après chaque situation, une question vous sera présentée et vous devrez y répondre oralement à l'aide de votre microphone.</p>
+    <p>Vous allez découvrir 2 situations que vous pourriez rencontrer dans votre environnement professionnel. Après chaque situation, une question vous sera présentée et vous devrez y répondre oralement à l'aide de votre microphone.</p>
     <p>Il s'agit de réfléchir à voix haute: décrivez ce que vous comprenez de la situation, ce que vous en pensez et comment vous envisageriez de réagir.</p>
     <p>Il n'y a pas de bonne ou de mauvaise réponse. Le but est uniquement de produire une réponse sincère et spontanée.</p>
   `,
