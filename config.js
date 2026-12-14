@@ -1,3 +1,4 @@
+// 1. CONFIGURATION FIREBASE
 const FIREBASE_CONFIG = {
   apiKey: "AIzaSyDzjzPz4F5T3XXrG60DyHlOVLPtZIa76SA",
   authDomain: "ecp-phase-1.firebaseapp.com",
@@ -13,57 +14,80 @@ const FIREBASE_CONFIG = {
 const STUDY_CONTENT = {
   title: "Analyse des pratiques professionnelles",
 
-  // Page 1 : Présentation
+  // Page 1 : Présentation longue
   presentationTitle: "Présentation de l'étude",
   presentationText: `
-    <p>Bienvenue dans cette étude sur l'analyse de pratique professionnelle.
-    Votre participation durera environ <strong>10 minutes</strong>.
-    Vous devrez enregistrer votre réponse à l'aide du microphone de votre ordinateur.
-    Assurez-vous d'avoir le matériel nécessaire pour participer à cette étude.</p>
+    <p>Bienvenue dans cette étude sur l'analyse de pratique professionnelle.</p>
+    <p>Votre participation durera environ <strong>10 minutes</strong>. Au cours de cette session, vous découvrirez plusieurs situations professionnelles et vous enregistrerez vos réponses orales à l'aide du microphone de votre ordinateur.</p>
+    <p>Pour garantir l'anonymat de vos données, aucune information nominative (ni nom, ni prénom, ni adresse email) ne vous est demandée. Vous créerez simplement un <strong>code personnel unique</strong> qui permettra d'identifier votre participation de manière anonyme.</p>
     <ul>
-      <li>Assurez-vous d'être dans un endroit calme.</li>
+      <li>Assurez-vous d'être dans un endroit calme et de disposer d'un microphone fonctionnel.</li>
       <li>Autorisez l'accès au microphone lorsque votre navigateur vous le demandera.</li>
+      <li>Allez jusqu'à la page finale de remerciements pour que vos réponses soient bien enregistrées.</li>
     </ul>
   `,
 
   // Page 2 : Consignes
   instructionsTitle: "Consignes",
   instructions: `
-    <p>Vous allez découvrir une situation que vous pourriez rencontrer dans votre environnement professionnel. Il vous sera ensuite présenté une question à laquelle vous devrez répondre oralement à l'aide de votre microphone.</p>
-    <p>Je vous demande de réfléchir à voix haute. Dites-moi ce que vous comprenez de la situation, ce que vous en pensez, les questions que vous vous posez et comment vous envisageriez de réagir. Il n'y a pas de bonne ou de mauvaise réponse. Le but est uniquement de produire une réponse sincère et spontanée.</p>
+    <p>Vous allez découvrir 4 situations que vous pourriez rencontrer dans votre environnement professionnel. Après chaque situation, une question vous sera présentée et vous devrez y répondre oralement à l'aide de votre microphone.</p>
+    <p>Je vous demande de réfléchir à voix haute. Dites-moi ce que vous comprenez de la situation, ce que vous en pensez, les questions que vous vous posez et comment vous envisageriez de réagir.</p>
+    <p>Il n'y a pas de bonne ou de mauvaise réponse. Le but est uniquement de produire une réponse sincère et spontanée.</p>
   `,
 
-  // Page 3 : Champs du formulaire (tu peux en ajouter ou retirer ici)
-  participantFields: [
-    { id: "nom", label: "Nom", type: "text", required: true, placeholder: "Ex. Dupont" },
-    { id: "prenom", label: "Prénom", type: "text", required: true, placeholder: "Ex. Camille" },
-    { id: "email", label: "Email ou Numéro étudiant (optionnel)", type: "text", required: false, placeholder: "Ex. camille@univ.fr" }
-  ],
-
-  // Page 4 : Mise en situation
-  situationTitle: "Mise en situation",
-  situationText: `
-    <p><em>[Texte de la situation à modifier ici]</em></p>
-    <p>Imaginez que vous êtes confronté(e) à la scène suivante : vous devez prendre une décision rapide alors que plusieurs informations contradictoires vous parviennent simultanément...</p>
+  // Page 3 : Code personnel unique d'anonymisation
+  codeTitle: "Identification anonyme",
+  codeInstructions: `
+    <p>Veuillez créer un <strong>code personnel unique</strong> (par exemple : les initiales de votre ville de naissance suivies du jour de votre mois de naissance et de 2 lettres, comme <code>TOU14AB</code>).</p>
+    <p>Notez-le si vous souhaitez pouvoir le retrouver ultérieurement : il remplace toute donnée nominative.</p>
   `,
+  codeLabel: "Votre code personnel unique",
+  codePlaceholder: "Ex. TOU14AB",
+  codeMinLength: 4,
 
-  // Page 5 : Questions avec réponse vocale (tu peux en ajouter autant que souhaité)
-  questions: [
+  // 4 mises en situation tirées au sort (1 question audio par situation)
+  situations: [
     {
-      id: "q1",
-      title: "Question 1 / 2",
-      prompt: "Quelle est votre première réaction face à cette situation et pourquoi ?"
+      id: "sit_1",
+      title: "Mise en situation 1",
+      text: `
+        <p><em>[Texte de la situation 1 à modifier ici]</em></p>
+      `,
+      questionTitle: "Réponse orale — Situation 1",
+      questionPrompt: "Quelle est votre analyse de cette situation et comment réagiriez-vous ?"
     },
     {
-      id: "q2",
-      title: "Question 2 / 2",
-      prompt: "Quels éléments précis ont guidé votre choix ?"
+      id: "sit_2",
+      title: "Mise en situation 2",
+      text: `
+        <p><em>[Texte de la situation 2 à modifier ici]</em></p>
+      `,
+      questionTitle: "Réponse orale — Situation 2",
+      questionPrompt: "Quels éléments retenez-vous dans cette situation et quelles questions vous posez-vous ?"
+    },
+    {
+      id: "sit_3",
+      title: "Mise en situation 3",
+      text: `
+        <p><em>[Texte de la situation 3 à modifier ici]</em></p>
+      `,
+      questionTitle: "Réponse orale — Situation 3",
+      questionPrompt: "Comment comprenez-vous cette situation et quelle réponse envisageriez-vous ?"
+    },
+    {
+      id: "sit_4",
+      title: "Mise en situation 4",
+      text: `
+        <p><em>[Texte de la situation 4 à modifier ici]</em></p>
+      `,
+      questionTitle: "Réponse orale — Situation 4",
+      questionPrompt: "Quelle est votre réaction spontanée face à cette situation ?"
     }
   ],
 
   // Page 6 : Remerciements
   thankYouText: `
-    <p>Vos réponses audio et vos informations ont bien été enregistrées.</p>
+    <p>Vos réponses audio ont bien été enregistrées sous votre code personnel.</p>
     <p>Merci beaucoup pour votre contribution à cette recherche !</p>
   `
 };
