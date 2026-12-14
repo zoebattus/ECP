@@ -62,31 +62,49 @@ Vous avez également remarqué que ce collègue quitte régulièrement son poste
 Ces retards commencent à devenir un sujet de conversation au sein de votre équipe.</em></p>
       `,
       questionTitle: "Réponse orale — Situation 1",
-      questionPrompt: "Que vous évoque cette situation? Quelle émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
+      questionPrompt: "Que vous évoque cette situation? Quelles émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
     },
     {
       id: "sit_2",
       title: "Mise en situation 2",
       text: `
-        <p><em>[Texte de la situation 2 à modifier ici]</em></p>
+        <p><em>Vous effectuez votre alternance dans une entreprise depuis plusieurs mois. 
+        Vous entretenez des relations cordiales avec les membres de votre équipe, mais vous ne fréquentez habituellement pas vos collègues en dehors du travail.
+Depuis quelque temps, vous échangez régulièrement avec une collègue de votre service. Vous avez des centres d'intérêt communs et vous discutez parfois ensemble pendant les pauses.
+Un vendredi après-midi, alors que vous terminez votre journée, cette collègue vous propose de sortir dîner avec elle le week-end suivant. 
+Elle précise qu'il apprécie vos discussions et qu'il aimerait apprendre à mieux vous connaître en dehors du cadre professionnel.
+Vous êtes surpris(e) par cette proposition, car vous ne vous attendiez pas à ce qu'un collègue souhaite développer une relation en dehors du travail.
+Vous savez par ailleurs que ce collègue est plutôt sociable et qu'il lui arrive de proposer des sorties à d'autres personnes de l'entreprise. Toutefois, vous n'avez jamais été témoin de telles invitations.
+Vous vous demandez si cette proposition relève simplement d'une volonté de sympathiser, d'une démarche visant à développer son réseau professionnel ou d'une intention plus personnelle.</em></p>
       `,
       questionTitle: "Réponse orale — Situation 2",
-      questionPrompt: "Que vous évoque cette situation? Quelle émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
+      questionPrompt: "Que vous évoque cette situation? Quelles émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
     },
     {
       id: "sit_3",
       title: "Mise en situation 3",
       text: `
-        <p><em>[Texte de la situation 3 à modifier ici]</em></p>
+        <p><em>Vous êtes en alternance depuis quelques mois dans un service où vous travaillez régulièrement avec plusieurs salariés.
+Depuis votre arrivée, vous avez remarqué qu'une collègue répond souvent de manière assez sèche à vos questions.
+Lorsque vous lui demandez des précisions sur une tâche, elle vous répond parfois brièvement.
+Vous avez récemment remarqué qu'elle adopte une attitude beaucoup plus chaleureuse avec les autres membres de l'équipe : elle plaisante avec eux et prend le temps de discuter.
+Lors d'une réunion quelques jours auparavant, votre responsable vous a indiqué que votre travail était satisfaisant et que vous progressiez normalement dans votre apprentissage.</em></p>
       `,
       questionTitle: "Réponse orale — Situation 3",
-      questionPrompt: "Que vous évoque cette situation? Quelle émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
+      questionPrompt: "Que vous évoque cette situation? Quelles émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
     },
     {
       id: "sit_4",
       title: "Mise en situation 4",
       text: `
-        <p><em>[Texte de la situation 4 à modifier ici]</em></p>
+        <p><em>Vous êtes en alternance depuis plusieurs mois dans une entreprise. Votre travail est globalement apprécié et vous avez reçu quelques retours positifs de votre tuteur concernant votre progression.
+Lors d'un échange informel, votre responsable vous annonce qu'il souhaiterait vous confier la coordination d'un petit projet qui doit être mis en place dans les prochaines semaines. 
+Ce projet implique de travailler avec plusieurs salariés de l'entreprise et de présenter régulièrement l'avancement des travaux à la direction.
+Votre responsable vous explique qu'il pense que vous avez les capacités nécessaires pour mener cette mission et que cela pourrait constituer une expérience intéressante pour votre parcours professionnel.
+Vous êtes plutôt satisfait(e) de cette proposition, mais vous savez que plusieurs salariés plus expérimentés auraient également pu être sollicités. 
+Vous avez d'ailleurs entendu récemment deux collègues exprimer leur intérêt pour ce projet.
+Votre responsable ne vous a pas précisé pourquoi il vous avait choisi(e), ni si cette mission était accompagnée d'une adaptation de votre charge de travail habituelle.
+Vous vous demandez donc si cette proposition traduit une véritable reconnaissance de vos compétences, une volonté de vous faire progresser ou simplement un besoin de répartir une charge de travail supplémentaire.</em></p>
       `,
       questionTitle: "Réponse orale — Situation 4",
       questionPrompt: "Que vous évoque cette situation? Quelle émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
