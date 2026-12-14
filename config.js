@@ -20,7 +20,8 @@ const STUDY_CONTENT = {
     <p>Bienvenue dans cette étude sur l'analyse de pratique professionnelle.</p>
     <p>Cette étude se déroulera en deux sessions similaires. Vous vous apprêtez à effectuer la première session.</p>
     <p>Au cours de ces sessions, vous découvrirez plusieurs situations professionnelles et vous enregistrerez vos commentaires à l'aide du microphone de votre ordinateur.</p>
-    <p>Pour garantir l'anonymat de vos données, aucune information nominative (ni nom, ni prénom, ni adresse email) ne vous est demandée. Vous allez simplement créer un <strong>code personnel unique</strong> qui permettra d'identifier votre participation de manière anonyme.</p>
+    <p>Pour garantir l'anonymat de vos données, aucune information nominative (ni nom, ni prénom, ni adresse email) ne vous est demandée. 
+    Vous allez simplement créer un <strong>code personnel unique</strong> qui permettra d'identifier votre participation de manière anonyme.</p>
     <p>Votre participation durera environ <strong>5 minutes</strong>.</p>
     <ul>
       <li>Assurez-vous d'être dans un endroit calme et de disposer d'un microphone fonctionnel.</li>
@@ -58,7 +59,6 @@ Depuis plusieurs semaines, vous constatez que votre collègue arrive systématiq
 Ces retards obligent parfois les autres membres de l'équipe à répéter certaines informations ou à attendre avant de commencer.
 Un jour, votre responsable fait une remarque devant toute l'équipe concernant le manque de ponctualité de ce collègue. 
 Celui-ci répond simplement qu'il fait « de son mieux » et qu'il ne peut pas toujours maîtriser les imprévus.
-Vous avez également remarqué que ce collègue quitte régulièrement son poste à l'heure, alors que d'autres membres de l'équipe restent parfois quelques minutes supplémentaires pour terminer leur travail.
 Ces retards commencent à devenir un sujet de conversation au sein de votre équipe.</em></p>
       `,
       questionTitle: "Réponse orale — Situation 1",
@@ -73,9 +73,7 @@ Lors d'un échange informel, votre responsable vous annonce qu'il souhaiterait v
 Ce projet implique de travailler avec plusieurs salariés de l'entreprise et de présenter régulièrement l'avancement des travaux à la direction.
 Votre responsable vous explique qu'il pense que vous avez les capacités nécessaires pour mener cette mission et que cela pourrait constituer une expérience intéressante pour votre parcours professionnel.
 Vous êtes plutôt satisfait(e) de cette proposition, mais vous savez que plusieurs salariés plus expérimentés auraient également pu être sollicités. 
-Vous avez d'ailleurs entendu récemment deux collègues exprimer leur intérêt pour ce projet.
-Votre responsable ne vous a pas précisé pourquoi il vous avait choisi(e), ni si cette mission était accompagnée d'une adaptation de votre charge de travail habituelle.
-Vous vous demandez donc si cette proposition traduit une véritable reconnaissance de vos compétences, une volonté de vous faire progresser ou simplement un besoin de répartir une charge de travail supplémentaire.</em></p>
+Vous avez d'ailleurs entendu récemment deux collègues exprimer leur intérêt pour ce projet.</em></p>
       `,
       questionTitle: "Réponse orale — Situation 2",
       questionPrompt: "Que vous évoque cette situation? Quelle émotions suscite-t-elle chez vous? De quelle manière réagiriez vous ?"
