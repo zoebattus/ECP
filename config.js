@@ -21,7 +21,7 @@ const STUDY_CONTENT = {
     <p>Cette étude se déroulera en deux sessions similaires. Vous vous apprêtez à effectuer la première session.</p>
     <p>Au cours de ces sessions, vous découvrirez plusieurs situations professionnelles et vous enregistrerez vos commentaires à l'aide du microphone de votre ordinateur.</p>
     <p>Pour garantir l'anonymat de vos données, aucune information nominative (ni nom, ni prénom, ni adresse email) ne vous est demandée. Vous allez simplement créer un <strong>code personnel unique</strong> qui permettra d'identifier votre participation de manière anonyme.</p>
-    <p>Votre participation durera environ <strong>10 minutes</strong>.<p>
+    <p>Votre participation durera environ <strong>10 minutes</strong>.</p>
     <ul>
       <li>Assurez-vous d'être dans un endroit calme et de disposer d'un microphone fonctionnel.</li>
       <li>Autorisez l'accès au microphone lorsque votre navigateur vous le demandera.</li>
