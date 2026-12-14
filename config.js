@@ -19,7 +19,7 @@ const STUDY_CONTENT = {
   presentationText: `
     <p>Bienvenue dans cette étude sur l'analyse de pratique professionnelle.</p>
     <p>Votre participation durera environ <strong>10 minutes</strong>. Au cours de cette session, vous découvrirez plusieurs situations professionnelles et vous enregistrerez vos commentaires à l'aide du microphone de votre ordinateur.</p>
-    <p>Pour garantir l'anonymat de vos données, aucune information nominative (ni nom, ni prénom, ni adresse email) ne vous est demandée. Vous créerez simplement un <strong>code personnel unique</strong> qui permettra d'identifier votre participation de manière anonyme.</p>
+    <p>Pour garantir l'anonymat de vos données, aucune information nominative (ni nom, ni prénom, ni adresse email) ne vous est demandée. Vous allez simplement créer un <strong>code personnel unique</strong> qui permettra d'identifier votre participation de manière anonyme.</p>
     <ul>
       <li>Assurez-vous d'être dans un endroit calme et de disposer d'un microphone fonctionnel.</li>
       <li>Autorisez l'accès au microphone lorsque votre navigateur vous le demandera.</li>
@@ -31,7 +31,7 @@ const STUDY_CONTENT = {
   instructionsTitle: "Consignes",
   instructions: `
     <p>Vous allez découvrir 4 situations que vous pourriez rencontrer dans votre environnement professionnel. Après chaque situation, une question vous sera présentée et vous devrez y répondre oralement à l'aide de votre microphone.</p>
-    <p>Je vous demande de réfléchir à voix haute. Dites-moi ce que vous comprenez de la situation, ce que vous en pensez, les questions que vous vous posez et comment vous envisageriez de réagir.</p>
+    <p>Il s'agit de réfléchir à voix haute: décrivez ce que vous comprenez de la situation, ce que vous en pensez et comment vous envisageriez de réagir.</p>
     <p>Il n'y a pas de bonne ou de mauvaise réponse. Le but est uniquement de produire une réponse sincère et spontanée.</p>
   `,
 
