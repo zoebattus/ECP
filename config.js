@@ -24,16 +24,18 @@ const STUDY_CONTENT = {
     Vous allez simplement créer un <strong>code personnel unique</strong> qui permettra d'identifier votre participation de manière anonyme.</p>
     <p>Votre participation durera environ <strong>5 minutes</strong>.</p>
     <ul>
-      <li>Assurez-vous d'être dans un endroit calme et de disposer d'un microphone fonctionnel.</li>
-      <li>Autorisez l'accès au microphone lorsque votre navigateur vous le demandera.</li>
-      <li>Allez jusqu'à la page finale de remerciements pour que vos réponses soient bien enregistrées.</li>
+      <li>Assurez-vous d'être dans un endroit calme et de disposer d'un micro fonctionnel.</li>
+      <li>Autorisez l'accès au micro lorsque votre navigateur vous le demandera.</li>
+      <li>Assurez-vous que le niveau du micro n'est pas trop fort.</li>
+      <li>Allez jusqu'à la page finale pour que vos réponses soient bien enregistrées.</li>
     </ul>
   `,
 
   // Page 2 : Consignes
   instructionsTitle: "Consignes",
   instructions: `
-    <p>Vous allez découvrir 2 situations que vous pourriez rencontrer dans votre environnement professionnel. Après chaque situation, une question vous sera présentée et vous devrez y répondre oralement à l'aide de votre microphone.</p>
+    <p>Vous allez découvrir 2 situations que vous pourriez rencontrer dans votre environnement professionnel.</p>
+    <p>Après chaque situation, quelques questions vous serons présentées pour vous aider à décrire ce que vous pensez.</p>
     <p>Il s'agit de réfléchir à voix haute: décrivez ce que vous comprenez de la situation, ce que vous en pensez et comment vous envisageriez de réagir.</p>
     <p>Il n'y a pas de bonne ou de mauvaise réponse. Le but est uniquement de produire une réponse sincère et spontanée.</p>
   `,
